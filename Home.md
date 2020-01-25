@@ -1,7 +1,4 @@
 Welcome to the ZenithDark wiki!
-
-***
-
 This is a page on how my iOS tweak works.
 
 ***
@@ -21,5 +18,7 @@ I'm not gonna show you how to setup Theos but you can follow the guide [here](ht
 **SDK**
 
 You will need the iOS SDK from [here] (https://github.com/DavidSkrundz/sdks). I use the iOS 12.2 SDK.
+
+***
 
 Once you have all of those look at this Wiki for more information! Happy coding!
