@@ -15,9 +15,11 @@ If you want to build it, here are some prerequisites:
 ***
 
 **Theos**
+
 I'm not gonna show you how to setup Theos but you can follow the guide [here](https://github.com/theos/theos/wiki/Installation)
 
 **SDK**
-You will need the iOS SDK from [here] (https://github.com/DavidSkrundz/sdks). I use the iOS 12.2 SDK.
+You will n
+eed the iOS SDK from [here] (https://github.com/DavidSkrundz/sdks). I use the iOS 12.2 SDK.
 
 Once you have all of those look at this Wiki for more information! Happy coding!
