@@ -1,3 +1,0 @@
-The control file Tells APT/the gui-based APT package manager (Cydia, Zebra, Sileo, Installer, etc) the information of the tweak, such as the bundle identifier, the name of the tweak, the dependencies, a link to the depiction of the tweak, and much more.
-
-This is pretty simple and straightforward. Basically all tweaks depend on mobilesubstrate, and if they have preferences, they depend on preferenceloader.
